@@ -14,3 +14,6 @@ A local GRC/ISSO compliance auditing utility using **PowerShell 7** for host bas
 
 ## Data Hygiene
 Host telemetry (aseline_telemetry.json), compliance exports (poam_baseline_findings.csv), and general *.json / *.csv artifacts are excluded via .gitignore.
+
+## RMF Documentation Artifacts
+- See [docs/SSP_Control_Mapping_Example.md](docs/SSP_Control_Mapping_Example.md) for a sanitized System Security Plan (SSP) control narrative and Plan of Action and Milestones (POA&M) intake entry generated from this auditor's findings.

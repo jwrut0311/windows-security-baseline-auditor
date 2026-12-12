@@ -1,0 +1,6 @@
+﻿# Host telemetry and compliance outputs
+baseline_telemetry.json
+poam_baseline_findings.csv
+*.csv
+*.json
+__pycache__/
